@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Show HN: German Enigma Machine Walkthrough | Interactive Concept</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #f4f6fb;
+    color: #182238;
+    font-family: Arial, sans-serif;
+}
+header {
+    background: #111d35;
+    color: white;
+    padding: 20px 8%;
+}
+header strong { font-size: 20px; }
+.hero {
+    padding: 65px 8%;
+    background: linear-gradient(120deg,#172b50,#315d91);
+    color: white;
+}
+.tag {
+    color: #b9d6ff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+h1 { font-size: clamp(35px,6vw,58px); margin: 15px 0; }
+.hero p { max-width: 650px; line-height: 1.7; font-size: 18px; }
+main {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+.panel {
+    background: white;
+    border-radius: 15px;
+    padding: 28px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 25px #18223812;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 18px;
+}
+label { display:block; margin: 15px 0 7px; font-weight: bold; }
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd4e2;
+    border-radius: 8px;
+    font-size: 16px;
+}
+button {
+    background: #2465c5;
+    color: white;
+    border: 0;
+    padding: 14px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 20px;
+}
+button:hover { background: #174b98; }
+.result {
+    margin-top: 20px;
+    padding: 20px;
+    background: #edf4ff;
+    border-radius: 10px;
+}
+.result strong { font-size: 30px; color: #174b98; }
+.muted { color: #68758b; line-height: 1.6; }
+footer {
+    text-align:center;
+    padding:30px;
+    color:#68758b;
+    font-size:13px;
+}
+</style>
+</head>
+<body>
+<header><strong>Show HN: German Enigma Machine Walkthrough</strong> <span style="float:right">Concept demo</span></header>
+<section class="hero">
+<div class="tag">Technology</div>
+<h1>Explore a better way to work.</h1>
+<p>Making a product workflow easier to understand. This interactive concept demonstrates one possible way to make that workflow easier.</p>
+</section>
+<main>
+<section class="panel">
+<h2>About the company</h2>
+<p>A step-by-step, interactive look inside the Enigma cipher machine: keys, lamps, rotors, the reflector, the stepping pawls and the plugboard.</p>
+<p class="muted">Discovered website: <a href="https://raemond.com/enigma/" target="_blank">raemond.com</a></p>
+</section>
+<section class="panel">
+<div class="tag" style="color:#2465c5">INTERACTIVE CONCEPT</div>
+<h2>Interactive product opportunity explorer</h2>
+<p class="muted">Explore an interactive product workflow. Change the values below to explore an illustrative scenario.</p>
+<div class="grid">
+<div>
+<label>Number of items</label>
+<input id="amount" type="number" value="100" min="0">
+</div>
+<div>
+<label>Estimated improvement (%)</label>
+<input id="rate" type="number" value="20" min="0">
+</div>
+</div>
+<button onclick="calculate()">Calculate scenario</button>
+<div class="result">
+<p>Illustrative improvement</p>
+<strong id="output">--</strong>
+<p class="muted">Illustrative calculation only. This is an independent concept, not an existing company product or connected service.</p>
+</div>
+</section>
+<section class="panel">
+<h2>Why this concept?</h2>
+<p>One possible opportunity for a company in the Technology space is to make this workflow easier to explore and understand.</p>
+<p class="muted">This demo was independently created using publicly available information. It does not represent the company's actual roadmap or internal needs.</p>
+</section>
+</main>
+<footer>Independent concept demo · Built to start a conversation</footer>
+<script>
+function calculate() {
+    const amount = Number(document.getElementById("amount").value);
+    const rate = Number(document.getElementById("rate").value);
+    if (!Number.isFinite(amount) || !Number.isFinite(rate) || amount < 0 || rate < 0) {
+        document.getElementById("output").textContent = "Enter valid positive values";
+        return;
+    }
+    const result = amount * rate / 100;
+    document.getElementById("output").textContent =
+        result.toLocaleString(undefined, {maximumFractionDigits: 2});
+}
+calculate();
+</script>
+</body>
+</html>
