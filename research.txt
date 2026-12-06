@@ -1,0 +1,6 @@
+Company: Show HN: German Enigma Machine Walkthrough
+Website: https://raemond.com/enigma/
+Description: A step-by-step, interactive look inside the Enigma cipher machine: keys, lamps, rotors, the reflector, the stepping pawls and the plugboard.
+Industry classification: Technology
+Demo idea: Interactive product opportunity explorer
+Opportunity hypothesis: Making a product workflow easier to understand
